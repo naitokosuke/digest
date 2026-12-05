@@ -22,11 +22,11 @@ interface Props {
   }
 }
 
-const props = defineProps<Props>()
+const { title, description, url, image, publishedAt, source } = defineProps<Props>()
 
 const proxyImageUrl = computed(() => {
-  if (!props.image) return undefined
-  return `/api/image?url=${encodeURIComponent(props.image)}`
+  if (!image) return undefined
+  return `/api/image?url=${encodeURIComponent(image)}`
 })
 </script>
 

@@ -36,7 +36,7 @@ export default defineNuxtConfig({
   // Lint / fmt / check run through Vite+ (vite.config.ts); the module only wires .vue
   // files into the generated tsconfig for `vize check`. Its SFC compiler is off: with
   // it on, prerendering `/` fails because <NuxtImg> resolves to Nuxt's stub instead of
-  // the @nuxt/image component (@vizejs/nuxt 0.627.0).
+  // the @nuxt/image component (@vizejs/nuxt 0.627.0, still so in 0.827.0).
   vize: { compiler: false, lint: false },
 
   routeRules: {
