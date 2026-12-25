@@ -12,21 +12,21 @@
   "dependencies": {
     "@nuxt/a11y": "1.0.0-alpha.1",
     "@nuxt/fonts": "1.2.2",
-    "@nuxt/hints": "1.1.6",
-    "@nuxt/icon": "2.6.4",
+    "@nuxt/hints": "1.1.7",
+    "@nuxt/icon": "2.6.5",
     "@nuxt/image": "2.2.1",
     "nuxt": "^4.7.1",
-    "vue": "^3.5.47",
-    "vue-router": "^5.6.1"
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
   },
   "devDependencies": {
     "@iconify-json/mdi": "^1.2.3",
     "@vizejs/nuxt": "0.827.0",
     "@vizejs/vite-plugin": "0.827.0",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vite-plus": "catalog:",
     "vize": "0.827.0",
-    "wrangler": "^4.171.0"
+    "wrangler": "^4.177.0"
   },
-  "packageManager": "pnpm@12.26.0"
+  "packageManager": "pnpm@12.30.1"
 }
