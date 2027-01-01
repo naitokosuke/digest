@@ -35,10 +35,14 @@ const { data: feeds, status } = await useFetch('/api/feeds')
   box-sizing: border-box;
 }
 
+:root {
+  color-scheme: light dark;
+}
+
 body {
   font-family: system-ui, -apple-system, sans-serif;
-  background: #f5f5f5;
-  color: #333;
+  background: light-dark(#f5f5f5, #121212);
+  color: light-dark(#333, #e6e2da);
   line-height: 1.6;
 }
 </style>
@@ -63,7 +67,7 @@ div {
     p {
       text-align: center;
       padding: 48px;
-      color: #666;
+      color: light-dark(#666, #b0aaa0);
     }
 
     section {
