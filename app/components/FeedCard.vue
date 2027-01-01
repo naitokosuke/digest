@@ -54,7 +54,7 @@ const proxyImageUrl = computed(() => {
 <style scoped>
 a {
   display: block;
-  background: #fff;
+  background: light-dark(#fff, #1e1e1e);
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
@@ -75,6 +75,10 @@ a {
       width: 100%;
       height: 100%;
       object-fit: cover;
+
+      @media (prefers-color-scheme: dark) {
+        filter: brightness(0.85);
+      }
     }
   }
 
@@ -90,7 +94,7 @@ a {
 
     p {
       font-size: 0.875rem;
-      color: #666;
+      color: light-dark(#666, #b0aaa0);
       margin: 0 0 12px;
       line-height: 1.5;
       display: -webkit-box;
@@ -105,7 +109,7 @@ a {
       align-items: center;
       justify-content: space-between;
       font-size: 0.75rem;
-      color: #888;
+      color: light-dark(#888, #a39e95);
 
       span {
         display: flex;
@@ -114,7 +118,7 @@ a {
       }
 
       time {
-        color: #999;
+        color: light-dark(#999, #a39e95);
       }
     }
   }
